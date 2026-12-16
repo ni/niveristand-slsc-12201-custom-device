@@ -76,6 +76,9 @@ stages:
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
         buildSpec: 'Configuration(Linux) Release'
+        copyDependencies:
+            - source: 'SLSC-12201 DIO/Linux_x64'
+              destination: 'SLSC-12201 DIO/Linux_x64'
       
     releaseVersion: '27.0.0'
     branch: $(BranchToBuild)
