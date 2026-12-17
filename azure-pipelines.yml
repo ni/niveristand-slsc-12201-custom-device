@@ -85,4 +85,4 @@ stages:
     debugBuild: 'no'
     buildOutputLocation: 'Built'
     archiveLocation: '\\nirvana\Measurements\VeriStandAddons\netcore\slsc_12201_custom_device'
-    repoName: 'niveristand-slsc-12201-custom-device'
+    repoName: 'slsc_12201_custom_device'
